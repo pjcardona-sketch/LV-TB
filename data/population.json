@@ -1,0 +1,61 @@
+{
+ "p_lesion": {
+  "H#1": 0.0,
+  "H#2": 0.292,
+  "H#3": 0.427
+ },
+ "nles": 10,
+ "nhost": 500,
+ "compositions": {
+  "100% H#1": {
+   "active": 0.0,
+   "clearers": 0.0,
+   "latent": 1.0,
+   "activation_day_median": null,
+   "activation_day_p25": null,
+   "activation_day_p75": null,
+   "active_with_sterilized_lesion": null,
+   "Btot_median_latent": 17160971.5
+  },
+  "99% H#1 + 1% H#3": {
+   "active": 0.042,
+   "clearers": 0.0,
+   "latent": 0.958,
+   "activation_day_median": 14.624373956594326,
+   "activation_day_p25": 12.821368948247079,
+   "activation_day_p75": 20.43405676126878,
+   "active_with_sterilized_lesion": 0.0,
+   "Btot_median_latent": 17275607.25
+  },
+  "97.5% H#1 + 2.5% H#3": {
+   "active": 0.11,
+   "clearers": 0.0,
+   "latent": 0.89,
+   "activation_day_median": 17.228714524207014,
+   "activation_day_p25": 14.724540901502504,
+   "activation_day_p75": 23.939899833055094,
+   "active_with_sterilized_lesion": 0.0,
+   "Btot_median_latent": 17693160.375
+  },
+  "95% H#1 + 5% H#3": {
+   "active": 0.19,
+   "clearers": 0.0,
+   "latent": 0.81,
+   "activation_day_median": 18.030050083472457,
+   "activation_day_p25": 13.622704507512521,
+   "activation_day_p75": 26.143572621035062,
+   "active_with_sterilized_lesion": 0.0,
+   "Btot_median_latent": 17813779.875
+  },
+  "90% H#1 + 10% H#3": {
+   "active": 0.342,
+   "clearers": 0.0,
+   "latent": 0.658,
+   "activation_day_median": 18.030050083472457,
+   "activation_day_p25": 14.223706176961604,
+   "activation_day_p75": 24.14023372287145,
+   "active_with_sterilized_lesion": 0.0,
+   "Btot_median_latent": 18713894.625
+  }
+ }
+}
