@@ -54,7 +54,7 @@ P = dict(
     cap=64*3,         # bacilli phagocytosed by a macrophage before it becomes foamy (c_M)  (Eq 38)
     nE=3,             # dead neutrophils phagocytosed by a macrophage before it becomes foamy (n_E)  (Eq 35)
     eps=0.90,         # fraction of phagocytosed bacilli that are killed (epsilon)  (Eq 28)
-    nN=20, nM=12,     # neutrophils or macrophages brought by each call  (Eq 8)
+    nN=20, nM=12,     # neutrophils or macrophages brought by each call: cells needed to surround the calling macrophage  (Eq 8)
     pN=0.01,          # nominal proportion of calls that bring neutrophils (set by each hypothesis)  (Eq 7)
     dN=LN2/2,         # neutrophil death rate (h^-1)  (Eq 42)
     shell=300.0,      # macrophage penetration depth into the necrotic mass (um)  (Eq 18)
@@ -77,7 +77,7 @@ P = dict(
     fD=0.1,           # fraction of the bacillary capacity c_M filled by one phagocytosed dead macrophage (10% of 192)  (Eq 38)
     t1000=120.0,      # core residence time (days) at which the doubling time reaches 1,000 h (semilogarithmic growth)  (Eq 47)
     Tmax=1000.0,      # maximum doubling time in the core (steady state, h)  (Eq 47)
-    nNET=12,          # new neutrophils attracted by each infected neutrophil that dies by NETosis (maximum)  (Eq 44)
+    nNET=12,          # new neutrophils attracted by each infected neutrophil that dies by NETosis (maximum): cells needed to surround a neutrophil  (Eq 44)
     KNET=3e3,         # neutrophils present at which NETosis recruitment is halved  (Eq 44)
 )
 # Three hypotheses. They differ in the mean number of macrophages brought by each call of a foamy macrophage,
